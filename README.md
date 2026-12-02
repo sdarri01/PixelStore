@@ -169,6 +169,10 @@ npm test
 
 **Siddharth Bhat** — [GitHub @sidxcodes](https://github.com/sidxcodes)
 
+## 👤 Co-Author(educational purposes)
+
+**Dariel Rincones**
+
 ## 📄 License
 
 MIT
